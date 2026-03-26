@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dsource\\repos\\deep_class_ch9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\complex.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\complex.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\Emergency Response System.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\Emergency Response System.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\saving_accont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\saving_accont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\all.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\all.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\tic_tac_toe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1B4048-9537-4DF5-8A8E-CF7E0D99BECA}|deep_class_ch9\\deep_class_ch9.vcxproj|solutionrelative:deep_class_ch9\\tic_tac_toe.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "rectangle.h",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\rectangle.h",
+              "RelativeDocumentMoniker": "deep_class_ch9\\rectangle.h",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\rectangle.h",
+              "RelativeToolTip": "deep_class_ch9\\rectangle.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-26T21:54:40.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "complex.h",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\complex.h",
+              "RelativeDocumentMoniker": "deep_class_ch9\\complex.h",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\complex.h",
+              "RelativeToolTip": "deep_class_ch9\\complex.h",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-26T21:54:12.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tic_tac_toe.h",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\tic_tac_toe.h",
+              "RelativeDocumentMoniker": "deep_class_ch9\\tic_tac_toe.h",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\tic_tac_toe.h",
+              "RelativeToolTip": "deep_class_ch9\\tic_tac_toe.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-26T21:52:58.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "saving_accont.h",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\saving_accont.h",
+              "RelativeDocumentMoniker": "deep_class_ch9\\saving_accont.h",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\saving_accont.h",
+              "RelativeToolTip": "deep_class_ch9\\saving_accont.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-26T21:53:07.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Emergency Response System.h",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\Emergency Response System.h",
+              "RelativeDocumentMoniker": "deep_class_ch9\\Emergency Response System.h",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\Emergency Response System.h",
+              "RelativeToolTip": "deep_class_ch9\\Emergency Response System.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-28T13:01:02.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "all.cpp",
+              "DocumentMoniker": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\all.cpp",
+              "RelativeDocumentMoniker": "deep_class_ch9\\all.cpp",
+              "ToolTip": "D:\\Dsource\\repos\\deep_class_ch9\\deep_class_ch9\\all.cpp",
+              "RelativeToolTip": "deep_class_ch9\\all.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAE8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-14T09:20:03.166Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

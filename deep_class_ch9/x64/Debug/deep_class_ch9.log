@@ -1,0 +1,17 @@
+﻿  all.cpp
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(18,15): warning C4244: '=': conversion from 'const _Ty' to 'float', possible loss of data
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(18,15): warning C4244:         with
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(18,15): warning C4244:         [
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(18,15): warning C4244:             _Ty=double
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(18,15): warning C4244:         ]
+  (compiling source file 'all.cpp')
+  
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(19,14): warning C4244: '=': conversion from 'const _Ty' to 'float', possible loss of data
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(19,14): warning C4244:         with
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(19,14): warning C4244:         [
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(19,14): warning C4244:             _Ty=double
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\rectangle.h(19,14): warning C4244:         ]
+  (compiling source file 'all.cpp')
+  
+C:\Users\notha\source\repos\deep_class_ch9\deep_class_ch9\all.cpp(13,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  deep_class_ch9.vcxproj -> C:\Users\notha\source\repos\deep_class_ch9\x64\Debug\deep_class_ch9.exe
